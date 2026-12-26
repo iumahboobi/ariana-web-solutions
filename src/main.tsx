@@ -9,7 +9,7 @@ const NUMBER = '+49 178 111 9665';
 const navIds = ['services','portfolio','about','contact'];
 const serviceIcons = [LayoutTemplate, ShoppingBag, MessageCircle, Globe2, Code2, ServerCog];
 const benefitIcons = [MonitorSmartphone, Globe2, MessageCircle, Headset];
-const langCodes: Record<Lang,string> = {en:'en',ps:'ps',fa:'fa-AF',ur:'ur-PK'};
+const langCodes: Record<Lang,string> = {en:'en',ps:'ps',fa:'fa-AF'};
 const isLang = (s: unknown): s is Lang => typeof s === 'string' && s in languages;
 const whatsapp = (msg:string) => 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);
 function Brand() { return <a className="brand" href="#home" aria-label="Ariana Web Solutions"><span className="brand-mark" aria-hidden="true"><i>‹</i><b>A</b><i>›</i><em/></span><span className="brand-name">ARIANA <strong>WEB SOLUTIONS</strong></span></a> }

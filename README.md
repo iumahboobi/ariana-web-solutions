@@ -1,6 +1,6 @@
 # Ariana Web Solutions
 
-Responsive digital-agency website, built with React 19, TypeScript, Vite and Lucide icons. Supports English, Pashto, Dari and Urdu, persistent language choice, RTL layout, selected portfolio demos, an accessible FAQ and a WhatsApp inquiry form.
+Responsive digital-agency website, built with React 19, TypeScript, Vite and Lucide icons. Supports English, Pashto and Dari, persistent language choice, RTL layout, selected portfolio demos, an accessible FAQ and a WhatsApp inquiry form.
 
 ## Development
 - `npm ci`
